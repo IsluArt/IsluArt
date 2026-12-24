@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stack-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/stack-light.svg"><img src="./profile/cards/stack-light.svg" width="100%" alt="Stack: C++, C#, C, Java, JavaScript, HTML, CSS, Python, Claude Code, Skill Creator, Blockbench, Blender, Krita, Minecraft, Paper, ModelEngine, ItemsAdder, Git, GitHub, VS Code, Cloudflare, Telegram"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stack-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/stack-light.svg"><img src="./profile/cards/stack-light.svg" width="100%" alt="Stack: Claude Code, Skill Creator, Blockbench, Blender, Krita, ModelEngine, ItemsAdder"></picture>
 </p>
 
 <p align="center">

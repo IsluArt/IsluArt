@@ -18,28 +18,13 @@
     { "message": "work with Nantexz Studios and GroundBlock", "date": "2026" }
   ],
   "stack": [
-    { "name": "C++", "icon": "cplusplus" },
-    { "name": "C#", "icon": "csharp" },
-    { "name": "C", "icon": "c" },
-    { "name": "Java", "icon": "java" },
-    { "name": "JavaScript", "icon": "javascript" },
-    { "name": "HTML", "icon": "html5" },
-    { "name": "CSS", "icon": "css" },
-    { "name": "Python", "icon": "python" },
     { "name": "Claude Code", "icon": "claudecode" },
     { "name": "Skill Creator", "icon": "skillcreator" },
     { "name": "Blockbench", "icon": "blockbench" },
     { "name": "Blender", "icon": "blender" },
     { "name": "Krita", "icon": "krita" },
-    { "name": "Minecraft", "icon": "minecraft" },
-    { "name": "Paper", "icon": "paper" },
     { "name": "ModelEngine", "icon": "modelengine" },
-    { "name": "ItemsAdder", "icon": "itemsadder" },
-    { "name": "Git", "icon": "git" },
-    { "name": "GitHub", "icon": "github" },
-    { "name": "VS Code", "icon": "vscode" },
-    { "name": "Cloudflare", "icon": "cloudflare" },
-    { "name": "Telegram", "icon": "telegram" }
+    { "name": "ItemsAdder", "icon": "itemsadder" }
   ],
   "projects": [
     {

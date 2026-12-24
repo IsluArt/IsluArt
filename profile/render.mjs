@@ -146,7 +146,8 @@ function logo(name, x, y, size) {
 }
 
 function stack() {
-  const m = motion(14), next = random('stack'), width = 1280, tile = 93 * PX, pitch = 101 * PX, left = 23 * PX, top = 86;
+  const m = motion(14), next = random('stack'), width = 1280, tile = 93 * PX, pitch = 101 * PX, top = 86;
+  const left = 23 * PX + Math.max(0, 8 - config.stack.length) * pitch / 2; // a single short row is centred
   const rows = Math.ceil(config.stack.length / 8), height = Math.round(top + rows * pitch + 14);
   const at = i => [left + i % 8 * pitch, top + Math.floor(i / 8) * pitch];
   const back = lattice(tile / 2 - 25 * PX, tile / 2 - 25 * PX, 18, 4);
