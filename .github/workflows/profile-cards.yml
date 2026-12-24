@@ -1,0 +1,40 @@
+name: Profile cards
+
+on:
+  schedule:
+    - cron: '17 4 * * *' # every day, away from the full hour, when GitHub's queue is longest
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'profile/**'
+      - '!profile/cards/**'
+
+permissions:
+  contents: write
+
+concurrency: profile-cards
+
+jobs:
+  cards:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7.0.1
+      - uses: actions/setup-node@v7.2.0
+        with:
+          node-version: 24
+      - run: npm ci
+      - run: npm run fetch
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - run: npm run render
+      - run: npm run check
+      - name: Commit if something changed
+        run: |
+          git add README.md profile/cards
+          git diff --cached --quiet && exit
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Update profile cards'
+          git push

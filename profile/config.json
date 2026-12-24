@@ -1,0 +1,134 @@
+{
+  "username": "IsluArt",
+  "name": "Yari",
+  "role": "AI LARPER",
+  "location": "Ancona, Italia",
+  "photo": {
+    "crop": { "left": 146, "top": 66, "size": 270 },
+    "lenses": [
+      [14, 24, 7, 5],
+      [25, 24, 5, 4]
+    ]
+  },
+  "about": [
+    { "message": "Minecraft Freelancer", "date": "this week" },
+    { "message": "ship ask-then-prompt, a Claude Code skill", "date": "Dec 2026" },
+    { "message": "launch islu.pages.dev, a Minecraft world you can explore", "date": "Dec 2026" },
+    { "message": "craft themed Minecraft packs: animated mobs, weapons, armor", "date": "Dec 2026", "branch": true },
+    { "message": "work with Nantexz Studios and GroundBlock", "date": "2026" }
+  ],
+  "stack": [
+    { "name": "C++", "icon": "cplusplus" },
+    { "name": "C#", "icon": "csharp" },
+    { "name": "C", "icon": "c" },
+    { "name": "Java", "icon": "java" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "HTML", "icon": "html5" },
+    { "name": "CSS", "icon": "css" },
+    { "name": "Python", "icon": "python" },
+    { "name": "Claude Code", "icon": "claudecode" },
+    { "name": "Skill Creator", "icon": "skillcreator" },
+    { "name": "MCP", "icon": "modelcontextprotocol" },
+    { "name": "SDXL", "icon": "stablediffusion" },
+    { "name": "Blockbench", "icon": "blockbench" },
+    { "name": "Blender", "icon": "blender" },
+    { "name": "Krita", "icon": "krita" },
+    { "name": "Godot", "icon": "godotengine" },
+    { "name": "Minecraft", "icon": "minecraft" },
+    { "name": "Paper", "icon": "paper" },
+    { "name": "ModelEngine", "icon": "modelengine" },
+    { "name": "ItemsAdder", "icon": "itemsadder" },
+    { "name": "Gradle", "icon": "gradle" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "three.js", "icon": "threedotjs" },
+    { "name": "Electron", "icon": "electron" },
+    { "name": "Rust", "icon": "rust" },
+    { "name": "Tauri", "icon": "tauri" },
+    { "name": "Git", "icon": "git" },
+    { "name": "GitHub", "icon": "github" },
+    { "name": "VS Code", "icon": "vscode" },
+    { "name": "Cloudflare", "icon": "cloudflare" },
+    { "name": "Telegram", "icon": "telegram" },
+    { "name": "FFmpeg", "icon": "ffmpeg" }
+  ],
+  "projects": [
+    {
+      "name": "ask-then-prompt",
+      "url": "https://github.com/IsluArt/ask-then-prompt",
+      "description": "Claude Code skill that asks what is missing, writes the full prompt, then does the work.",
+      "language": "Markdown",
+      "color": "#083fa1",
+      "tags": ["claude-code", "skills", "prompts"],
+      "art": [
+        [
+          "...........",
+          "...33333...",
+          "..34...43..",
+          ".......43..",
+          "......43...",
+          ".....43....",
+          ".....4.....",
+          "...........",
+          ".....44....",
+          ".....44....",
+          "..........."
+        ],
+        [
+          "...........",
+          ".44........",
+          "..34.......",
+          "...34......",
+          "....44.....",
+          "...34......",
+          "..34.......",
+          ".44........",
+          "...........",
+          "...3333333.",
+          "..........."
+        ]
+      ]
+    },
+    {
+      "name": "portfolio",
+      "url": "https://islu.pages.dev",
+      "description": "My works on floating Minecraft islands you can explore in 3D: mobs, weapons, armor, skins.",
+      "language": "JavaScript",
+      "color": "#f1e05a",
+      "tags": ["three.js", "Blockbench", "3D"],
+      "art": [
+        [
+          "...........",
+          ".444444444.",
+          ".433333334.",
+          ".434444434.",
+          ".434222434.",
+          ".434212434.",
+          ".434222434.",
+          ".434444434.",
+          ".433333334.",
+          ".444444444.",
+          "..........."
+        ],
+        [
+          "..333......",
+          ".33433.....",
+          ".34333..4..",
+          "..333..444.",
+          "...1...424.",
+          "...1...444.",
+          "44444444444",
+          ".232222322.",
+          "..2212222..",
+          "....212....",
+          ".....2....."
+        ]
+      ]
+    }
+  ],
+  "links": [
+    { "label": "Discord", "handle": "martiriyari", "icon": "discord", "url": "https://islu.pages.dev/#contatti" },
+    { "label": "GitHub", "handle": "IsluArt", "icon": "github", "url": "https://github.com/IsluArt" },
+    { "label": "Email", "handle": "islubusiness@gmail.com", "icon": "email", "url": "mailto:islubusiness@gmail.com" },
+    { "label": "Portfolio", "handle": "islu.pages.dev", "icon": "minecraft", "url": "https://islu.pages.dev" }
+  ]
+}
